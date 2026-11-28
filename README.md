@@ -1,6 +1,6 @@
 # Bonjour, je suis Zakaria Es-Salmy
 
-Étudiant ingénieur à l’École Centrale Méditerranée, intéressé par la data science appliquée, le machine learning, le diagnostic des systèmes, la supervision industrielle et les systèmes d’aide à la décision.
+Étudiant ingénieur à l’École Centrale Casablanca/Méditerranée, intéressé par la data science appliquée, le machine learning, le diagnostic des systèmes, la supervision industrielle et les systèmes d’aide à la décision.
 
 Je développe des projets orientés données, avec l’objectif de transformer des données brutes en indicateurs fiables, tableaux de bord et outils d’analyse utiles pour la compréhension et le pilotage de systèmes complexes.
 
